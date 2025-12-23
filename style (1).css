@@ -1,0 +1,717 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+:root{--a:0}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.left {
+    width: 25vw;
+}
+
+.right {
+    width: 70vw;
+    margin: 0px 5px;
+    /* overflow:scroll; */
+    position: relative;
+}
+
+.container {
+    margin-top: 5px;
+}
+
+.logo-image {
+    width: 32px;
+    margin-left: 28px;
+    margin-top: 6px;
+    fill: var(--decorative-base, #000000);
+    stroke: transparent;
+}
+
+.home-image {
+    width: 27px;
+    margin-left: 2vw;
+    /* margin-right: 20vw; */
+    border: 2px solid rgb(255, 246, 246);
+    border-radius: 50px;
+    padding: 10px;
+    background-color: rgb(228, 228, 228);
+}
+
+.first {
+    display: flex;
+    flex-direction: row;
+}
+
+.search {
+    width: 37vw;
+    background-color: rgb(22, 22, 22);
+    margin-left: 10px;
+    margin-right: 20vw;
+    border-radius: 50px;
+    display: flex;
+    height: 48px;
+    /* justify-content: center; */
+}
+
+.search-image {
+    width: 25px;
+    /* margin-top: 7px; */
+    margin-left: 10px;
+    opacity: 0.5;
+}
+
+.main {
+    background-color: black;
+    padding-top: 10px;
+}
+
+.search-input {
+    background-color: rgb(22, 22, 22);
+    border: none;
+    width: 30vw;
+    /* border-radius: 50px; */
+    border-style: none;
+    outline: none;
+    color: white;
+    margin-left: 10px;
+    font-size: 17px;
+}
+
+.search-input::placeholder {
+    color: rgba(240, 248, 255, 0.637);
+}
+
+.a {
+    /* align-items: center; */
+    /* text-align: center; */
+    justify-content: center;
+}
+
+.explore-btn {
+    /* margin-right: 7px; */
+    margin-right: -10vw;
+    margin-left: -3vw;
+    margin-top: 6px;
+    height: 36px;
+    width: 150px;
+    font-size: 15px;
+    border-radius: 25px;
+    position: absolute;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 767px) {
+    .explore-btn {
+        display: none;
+    }
+
+    .install-btn {
+        /* margin-left: 800%; */
+        width: 57px;
+        height: 46px;
+        /* background-color: red; */
+        /* border-radius: 25px; */
+        border: none;
+    }
+
+    .search {
+        margin-right: -18vw;
+        width: 50vw;
+    }
+
+    .search-input {
+        width: 35vw;
+    }
+}
+
+.install-btn {
+    width: 140px;
+    height: 35px;
+    color: white;
+    background-color: black;
+    border-style: none;
+    font-size: 15px;
+    /* border: 1px solid; */
+    margin-left: 10vw;
+    margin-top: 8px;
+}
+
+.bell {
+    width: 15px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.search-last {
+    width: 25px;
+    opacity: 0.5;
+}
+
+.saperator {
+    width: 1px;
+    height: 30px;
+    background-color: rgb(119, 119, 119);
+    margin-top: 14px;
+    margin-right: 20px;
+    margin-left: -10px;
+}
+
+.account {
+    width: 30px;
+    height: 30px;
+    border: 8px solid rgb(37, 37, 37);
+    border-radius: 50px;
+    background-color: rgb(180, 82, 1);
+    text-align: center;
+    /* justify-content: center; */
+    position: relative;
+    /* left: 50%; */
+    /* transform: translate(50%); */
+    /* display: inline-block; */
+    font-size: 25px;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.heading {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    padding-top: 14px;
+    font-weight: bold;
+    align-items: center;
+    padding: 23px 14px;
+    font-size: 13px;
+}
+
+.heading img {
+    width: 20px;
+}
+
+.library {
+    min-height: 80vh;
+    position: relative;
+}
+
+.header {
+    display: flex;
+    /* background-color: rgb(32, 32, 32); */
+}
+
+.nav {
+    height: 50px;
+    /* background-color: green; */
+    display: flex;
+    width: 100%;
+    position: sticky;
+    border-radius: 7px 7px 0px 0px;
+}
+
+.nav-btns {
+    margin: 13px;
+    height: 30px;
+    border-radius: 50px;
+    border-style: none;
+    /* width: 50px; */
+}
+
+.nav-btns :hover {
+    background-color: gray;
+
+}
+
+.music {
+    background-color: rgb(37, 37, 37);
+    color: white;
+    cursor: pointer;
+}
+
+.music:hover {
+    background-color: rgb(71, 70, 70);
+    cursor: pointer;
+}
+
+.install-btn:hover {
+    font-size: 16px;
+}
+
+.home-image:hover {
+    background-color: rgb(187, 184, 184);
+    transition: all 0.5s ease-in-out;
+}
+
+.search:hover {
+    background-color: rgb(41, 40, 40);
+}
+
+.search-input:hover {
+    background-color: rgb(41, 40, 40);
+}
+
+.all {
+    width: 40px;
+}
+
+.left {
+    width: 36vw;
+}
+
+.recomended h1 {
+    margin-top: 18px;
+}
+
+.recomended {
+    overflow-y: hidden;
+    max-height: 70vh;
+    padding: 0px 13px;
+    position: relative;
+}
+
+.card {
+    width: 150px;
+    padding: 7px 3px;
+    background-color: #252525;
+    border-radius: 5px;
+    position: relative;
+    transition: all .5s;
+    height: 210px;
+}
+.card:hover{
+    cursor: pointer;
+    --a: 1;
+    background-color: rgb(48, 48, 48);
+}
+
+.card img {
+    height: 140px;
+}
+
+.card-container {
+    display: flex;
+    gap: 10px;
+    margin: 30px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+    max-height: 70vh;
+}
+
+.play {
+    margin-top: 85px;
+    margin-left: 95px;
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #1fdf64;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: var(--a);
+    transition: all 1s ease-out;
+}
+
+.playbar {
+    position: fixed;
+    /* margin-left: 20px; */
+    bottom: 30px;
+    left: 34vw;
+    background-color: #1fdf64;
+    width: calc(68vw - 110px);
+    height: 60px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.seekbar {
+    height: 3px;
+    width: calc(100vw - 50px);
+    background-color: #000000;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 10px;
+    cursor: pointer;
+}
+
+.circle {
+    width: 15px;
+    height: 15px;
+    border-radius: 13px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    bottom: 7px;
+    left: 0px;
+    transition: left 0.1s;
+    cursor: pointer;
+}
+
+.abovebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: -10vw;
+}
+
+.songinfo {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.song-duration {
+    text-align: left;
+    font-size: 0.9em;
+    margin-right: 1vw;
+}
+
+.song-name {
+    text-align: right;
+    font-size: 1em;
+}
+
+
+
+.song-btns {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    margin-left: 4vw;
+}
+
+.songtime {
+    flex: 1;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.song-btns img {
+    width: 25px;
+    cursor: pointer;
+}
+
+
+.songlist ul {
+    padding: 0 42px;
+}
+
+.songlist ul li {
+    list-style-type: decimal;
+    display: flex;
+    padding: 12px 0;
+    border: 1px solid white;
+    margin: 12px 0;
+    padding: 13px;
+    border-radius: 5px;
+}
+
+.music2 {
+    display: flex;
+    gap: 34px;
+    cursor: pointer;
+    border: 1px solid white;
+    margin: 55px;
+    padding: 13px;
+    border-radius: 5px;
+}
+
+.playnow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.playnow span {
+    font-size: 15px;
+    width: 64px;
+    /* padding: 12px; */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.hamburger {
+    display: none;
+}
+
+.close {
+    display: none;
+}
+
+.pause {
+    /* width: 10px; ; */
+}
+
+.info div {
+    word-break: break-all;
+}
+.volume{
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* gap: 12px; */
+    margin-right: -637px;
+}
+.range {
+    /* opacity: 0; Initial state: hidden*/
+    /* visibility: hidden; /*Initially hidden, but present in layout*/
+    /* transition: opacity 1s, visibility 1s; Fade-in transition */ 
+    margin-top: -19px;
+    margin-right: 255px;
+}
+
+.volume:hover .range {
+    opacity: 1;
+    visibility: visible; /*Show element when hovering*/
+    transition: opacity 1s 1s, visibility 0s 1s; /*Delay for visibility*/
+}
+
+.volume-img{
+    width: 24px;
+    margin-top: -3vh;
+    margin-right: 368px;}
+
+
+@media screen and (max-width: 767px) {
+    /* .card{
+        display: flex;
+        flex-direction: row;
+        overflow: scroll;
+    } */
+    .card-container{
+        display: flex;
+        flex-direction: row;
+        overflow-x: scroll;
+        overflow-y: hidden;
+    }
+    .abovebar{
+        height: 3vh;
+    }
+    .song-btns{
+        margin-bottom: 15px;
+        margin-left: 12px;
+    }
+    .install-btn {
+        width: 57px;
+        /* height: 46px; */
+        margin-left: 20vw;
+
+    }
+
+    .left {
+        /* background-color: red; */
+        position: absolute;
+        left: -120%;
+        transition: all 0.5s;
+        z-index: 1;
+        width: 370px;
+        /* background-color: black; */
+        border: 8px solid rgb(41, 39, 39);
+        border-radius: 15px;
+        border-left: none;
+        padding: 0;
+    }
+
+    .right {
+        width: 100vw
+    }
+
+    .playbar {
+        left: 3vw;
+        width: 90vw;
+        height: 7vh;
+        display:list-item
+    }
+
+    .hamburger {
+        display: block;
+        margin-top: 8px;
+        margin-left: 12px;
+        margin-right: -12px;
+        cursor: pointer;
+        height: 30px;
+    }
+
+    .close {
+        /* margin-left: 100px; */
+        position: absolute;
+        right: 31px;
+        /* top: 29px; */
+        cursor: pointer;
+        display: flex;
+
+    }
+}
+
+.install-btn-image {
+    width: 15px;
+    /* height: 35px; */
+    margin-left: -1vw;
+    margin-top: 2px;
+    margin-right: 1vw;
+}
+
+@media screen and (max-width: 500px) {
+    .song-duration{
+        margin-left: 38px;
+    }
+    .song-name{
+        margin-left: 38px;
+    }
+    .install-btn {
+        display: none;
+        /* width: 30px;
+        height: 50px;
+        border: 2px solid white;
+        font-size: 11px; */
+    }
+
+    .card-container {
+        /* justify-content: center; */
+        overflow-x: auto;
+        overflow-y: hidden;
+        width: 100%;
+        -webkit-overflow-scrolling: touch;
+        display: flex;
+        flex-direction: column;
+        height: 30vh;
+        scroll-behavior: smooth;
+        scrollbar-width: none;    
+    }
+
+    .card-container {
+        margin: 0;
+    }
+
+    .abovebar{
+        flex-direction: column;
+        /* gap: 23px; */
+        align-items: center;
+        justify-content: center;
+        margin-left: -25px;
+    }
+
+    .install-btn-image {
+        margin-left: 2.5px;
+    }
+
+    .search {
+        width: 50vw;
+        margin-left: 2px;
+    }
+
+    .search-input {
+        width: 36vw;
+        margin-left: 0vw;
+    }
+    .search-input::placeholder{
+        font-size: small;
+    }
+    .saperator{
+        margin-left: -1vw;
+        margin-right: 1vw;
+    }
+    /* .volume{
+        margin-left: 5vw;
+    } */
+    .search-last{
+        width: 17px;
+        margin-left: -4px;
+    }
+    .bell{
+        margin-left: 19vw;
+        margin-right: -2vw;
+    }
+
+    .search-input ::placeholder {
+        content: none;
+    }
+
+    .logo-image {
+        margin-left: 15px;
+        margin-top: 10px;
+    }
+
+    .home-image {
+        margin-left: 3px;
+        width: 20px;
+        margin-top: 4px;
+    }
+    .search-image{
+        width: 20px;
+    }
+    .volume{
+        /* margin-right: -260px; */
+        margin-top: -0.8vh;
+        /* margin-right: -42vw; */
+        margin-left: -15vw;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: row;
+        /* gap: -10px; */
+    }
+    .playbar{
+        height: 9vh;
+    }
+    .songinfo{
+        margin-top: -2vh;
+    }
+    .song-btns{
+        margin-top: 0vh;
+    }
+    .volume-img{
+        margin-left: 0vw;
+    }
+    .range{
+        /* margin-right: 100px; */
+        margin-left: -75vw;
+    }
+}
+
+@media screen and (min-width: 2000px) {
+    .explore-btn {
+        margin-left: 66vw;
+        height: 80px;
+        width: 200px;
+        font-size: 25px;
+        margin-top: 19px;
+        border-radius: 50px
+    }
+
+    .install-btn {
+        margin-left: 77vw;
+    }
+
+    .search {
+        position: absolute;
+        top: 2.5%;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 80px;
+    }
+
+    .container {
+        margin-top: 80px;
+    }
+
+    .search-input {
+        /* height: 70px; */
+        font-size: 30px;
+    }
+
+    .search-image {
+        width: 50px;
+        margin-left: 25px;
+    }
+
+}

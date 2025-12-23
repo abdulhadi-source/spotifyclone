@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="first">
+            <img class="hamburger invert" src="hamburger.svg" alt="">
+            <span><img class="logo-image invert" src="logi.svg" alt="logo"></span>
+            <span><img src="home.svg" alt="" class="home-image invert a"></span>
+            <span class="search">
+                <img src="search.svg " alt="" class="search-image invert">
+                <input type="text" class="search-input" placeholder="What do you want to play?">
+                <span class="saperator"></span>
+                <img src="serach last.svg" alt="" class="search-last invert">
+            </span>
+            <span class="explore-install-btns"><button class="explore-btn">Explore Premium</button>
+                <button class="install-btn b"><img class="install-btn-image invert" src="install.svg" alt="">Install
+                    app</button>
+            </span>
+            <span><img src="bell.svg" alt="" class="bell invert"></span>
+            <span class="account">A</span>
+        </div>
+        <div class="container bg-black flex">
+            <div class="left">
+                <div class="library bg-grey rounded m-1 p-1">
+                    <div class="heading">
+                        <img class="invert" src="playlist.svg" alt="">
+                        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+                            YourLibrary</h2>
+                        <img class="invert close" src="close.svg" alt="">
+                    </div>
+                    <!-- <div class="music2">
+                        <img class="invert" src="music.svg" alt="">
+                        <div class="info">
+                            <div>Song name</div>
+                            <div>Song artist</div>
+                        </div>
+                        <div class="playnow">
+                            <span>Play Now</span>
+                            <img class="invert" src="play.svg" alt="play">
+                        </div>
+                    </div> -->
+                    <div class="songlist">
+                        <ul>
+                            <li>
+                                <div class="playnow">
+                                    <span>Play Now</span>
+                                    <img class="invert" src="play.svg" alt="play">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="right bg-grey">
+                <div class="header">
+                    <div class="nav">
+                        <button class="all nav-btns" style="padding: 5px 10px;">All</button>
+                        <button class="music nav-btns" style="padding:5px 10px;">Music</button>
+                    </div>
+                </div>
+                <div class="recomended">
+                    <h1>Recomended For You</h1>
+                    <div class="card-container">
+                        <div data-folder="cs" class="card">
+                            <div class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                                    fill="black">
+                                    <path
+                                        d="M18.8906 12.846C18.5371 14.189 16.8667 15.138 13.5257 17.0361C10.296 18.8709 8.6812 19.7884 7.37983 19.4196C6.8418 19.2671 6.35159 18.9776 5.95624 18.5787C5 17.6139 5 15.7426 5 12C5 8.2574 5 6.3861 5.95624 5.42132C6.35159 5.02245 6.8418 4.73288 7.37983 4.58042C8.6812 4.21165 10.296 5.12907 13.5257 6.96393C16.8667 8.86197 18.5371 9.811 18.8906 11.154C19.0365 11.7084 19.0365 12.2916 18.8906 12.846Z"
+                                        stroke="black" stroke-width="1.5" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <img style="width: 100%;"
+                                src="https://i.scdn.co/image/ab67706f000000024ae0329c4ae5587e43d40efd" alt="">
+                            <p>soundtrack your chaye time, picnic hangs, or just a cozy day in.</p>
+                        </div>
+                        <div data-folder="ncs" class="card">
+                            <div data-folder="cs" class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"
+                                    fill="black">
+                                    <path
+                                        d="M18.8906 12.846C18.5371 14.189 16.8667 15.138 13.5257 17.0361C10.296 18.8709 8.6812 19.7884 7.37983 19.4196C6.8418 19.2671 6.35159 18.9776 5.95624 18.5787C5 17.6139 5 15.7426 5 12C5 8.2574 5 6.3861 5.95624 5.42132C6.35159 5.02245 6.8418 4.73288 7.37983 4.58042C8.6812 4.21165 10.296 5.12907 13.5257 6.96393C16.8667 8.86197 18.5371 9.811 18.8906 11.154C19.0365 11.7084 19.0365 12.2916 18.8906 12.846Z"
+                                        stroke="black" stroke-width="1.5" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <img style="width: 100%;"
+                                src="https://i.scdn.co/image/ab67706f000000024ae0329c4ae5587e43d40efd" alt="">
+                            <p>soundtrack your chaye time, picnic hangs, or just a cozy day in.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle"></div>
+                    </div>
+                    <div class="abovebar">
+                        <div class="songinfo">
+                            <span class="song-name"></span>
+                        </div>
+                        <div class="song-btns">
+                            <img id="previous" src="previous.svg" alt="previous">
+                            <img id="play2" src="play.svg" alt="play">
+                            <img id="next" src="next.svg" alt="next">
+                        </div>
+                        <div class="songinfo">
+                            <span class="song-duration"></span>
+                        </div>
+                    </div>
+                    <div class="volume">
+                        <img class="volume-img" src="volume.svg" alt="volume">
+                        <div class="range"><input style="width: 80px;" type="range" name="volume"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
